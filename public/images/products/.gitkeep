@@ -1,0 +1,2 @@
+# Put unaltered jewellery product photographs here, then reference them as
+# /images/products/<file>.webp in src/data/products.ts (plate.src).

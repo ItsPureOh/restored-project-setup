@@ -1,0 +1,2 @@
+# Put local painting files here, then reference them as /images/artworks/<file>.webp
+# in src/data/artworks.ts. See README section 3.

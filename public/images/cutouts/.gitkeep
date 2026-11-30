@@ -1,0 +1,2 @@
+# Put transparent PNG/WebP jewellery cut-outs here for layered composites.
+# Reference them as /images/cutouts/<file>.webp in src/data/products.ts (cutout).

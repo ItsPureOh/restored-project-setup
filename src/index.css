@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ink: #302a24;
+    --gold: #a88d60;
+    --ivory: #f1ede3;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ivory font-sans text-ink antialiased;
+    font-size: 16px;
+  }
+
+  ::selection {
+    background: #a88d60;
+    color: #f1ede3;
+  }
+
+  :focus-visible {
+    outline: 2px solid #a88d60;
+    outline-offset: 3px;
+  }
+
+  img {
+    -webkit-user-drag: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  .label {
+    @apply font-sans text-[10px] font-normal uppercase leading-none tracking-label text-[#6B6357];
+  }
+
+  .label-gold {
+    @apply font-sans text-[10px] font-normal uppercase leading-none tracking-label text-[#8A6F41];
+  }
+
+  .rule {
+    @apply h-px w-full bg-ink/15;
+  }
+
+  .rule-gold {
+    @apply h-px w-full bg-gold/40;
+  }
+
+  .body-copy {
+    @apply font-sans text-[15px] font-light leading-[1.85] text-ink/75 sm:text-base;
+  }
+
+  .display-xl {
+    @apply font-serif font-light leading-[0.9] tracking-[-0.02em];
+  }
+
+  .editorial-link {
+    @apply relative inline-flex items-center gap-2 font-sans text-[10px] uppercase tracking-label text-ink transition-colors duration-500 hover:text-gold;
+  }
+
+  .paper-grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.42'/%3E%3C/svg%3E");
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .writing-vertical {
+    writing-mode: vertical-rl;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
